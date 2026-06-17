@@ -1,0 +1,11 @@
+{
+  "test_validation_mode": "subset",
+  "validation_test_files": [
+    "packages/io/tests/unit/TruncatedReadHandleTest.php",
+    "packages/io/tests/unit/IterableReadHandleTest.php",
+    "packages/io/tests/unit/MemoryHandleTest.php",
+    "packages/io/tests/unit/ReaderTest.php"
+  ],
+  "validation_test_file_count": 4,
+  "validation_tests_executed": null
+}
